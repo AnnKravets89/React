@@ -1,4 +1,4 @@
-import Users from "../components/Users.tsx";
+import Users from "../components/users-components/Users.tsx";
 
 const UsersPage = () => {
     return (
