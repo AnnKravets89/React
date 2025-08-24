@@ -1,5 +1,6 @@
 import type {IUser} from "../models/users-models/UserModel.ts";
 import type {IPost} from "../models/posts-models/PostModel.ts";
+import type {IComment} from "../models/comments-models/CommentModel.ts";
 
 const baseUrl = 'https://jsonplaceholder.typicode.com';
 
@@ -21,6 +22,16 @@ export const postService = {
         console.log(posts);
 
         return posts;
+    }
+}
+
+export const commentService = {
+    getComments: async (): Promise<IComment[]> => {
+        const comments = await fetch(baseUrl + '/comments')
+            .then(value => value.json());
+        console.log(comments);
+
+        return comments;
     }
 }
 
