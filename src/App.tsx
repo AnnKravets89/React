@@ -1,10 +1,9 @@
+import Users from "./components/Users.tsx";
 
-function App() {
-
-  return (
+const App = ()=>  {
+    return (
     <>
-
-
+        <Users/>
     </>
   )
 }
